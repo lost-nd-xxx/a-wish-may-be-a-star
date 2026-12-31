@@ -1,16 +1,16 @@
-charset, Shift_JIS
+charset, UTF-8
 descript
 {
 	version,1
 }
 surface3000
 {
-	//‹•–³
+	//è™šç„¡
 	element0,base,surface3000.png,0,0
 }
 surface100
 {
-	//–³•\î-ŠJŠá1
+	//ç„¡è¡¨æƒ…-é–‹çœ¼1
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -18,7 +18,7 @@ surface100
 }
 surface101
 {
-	//•ÎŠç-ŠJŠá1
+	//æ™®ç¬‘é¡”-é–‹çœ¼1
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -26,7 +26,7 @@ surface101
 }
 surface102
 {
-	//”ßÎŠç-ŠJŠá1
+	//æ‚²ç¬‘é¡”-é–‹çœ¼1
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -34,7 +34,7 @@ surface102
 }
 surface103
 {
-	//ˆ«ÎŠç-ŠJŠá1
+	//æ‚ªç¬‘é¡”-é–‹çœ¼1
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -42,7 +42,7 @@ surface103
 }
 surface104
 {
-	//Œy—-ŠJŠá1
+	//è»½è½è¾¼-é–‹çœ¼1
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -50,7 +50,7 @@ surface104
 }
 surface105
 {
-	//d—-ŠJŠá1
+	//é‡è½è¾¼-é–‹çœ¼1
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -58,7 +58,7 @@ surface105
 }
 surface106
 {
-	//‹Á‚«-ŠJŠá1
+	//é©šã-é–‹çœ¼1
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -66,7 +66,7 @@ surface106
 }
 surface107
 {
-	//“{‚è-ŠJŠá1
+	//æ€’ã‚Š-é–‹çœ¼1
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -74,7 +74,7 @@ surface107
 }
 surface110
 {
-	//–³•\î-”¼–Ú1
+	//ç„¡è¡¨æƒ…-åŠç›®1
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -82,7 +82,7 @@ surface110
 }
 surface111
 {
-	//•ÎŠç-”¼–Ú1
+	//æ™®ç¬‘é¡”-åŠç›®1
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -90,7 +90,7 @@ surface111
 }
 surface112
 {
-	//”ßÎŠç-”¼–Ú1
+	//æ‚²ç¬‘é¡”-åŠç›®1
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -98,7 +98,7 @@ surface112
 }
 surface113
 {
-	//ˆ«ÎŠç-”¼–Ú1
+	//æ‚ªç¬‘é¡”-åŠç›®1
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -106,7 +106,7 @@ surface113
 }
 surface114
 {
-	//Œy—-”¼–Ú1
+	//è»½è½è¾¼-åŠç›®1
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -114,7 +114,7 @@ surface114
 }
 surface115
 {
-	//d—-”¼–Ú1
+	//é‡è½è¾¼-åŠç›®1
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -122,7 +122,7 @@ surface115
 }
 surface116
 {
-	//‹Á‚«-”¼–Ú1
+	//é©šã-åŠç›®1
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -130,7 +130,7 @@ surface116
 }
 surface117
 {
-	//“{‚è-”¼–Ú1
+	//æ€’ã‚Š-åŠç›®1
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -138,7 +138,7 @@ surface117
 }
 surface120
 {
-	//–³•\î-–Ú•Â
+	//ç„¡è¡¨æƒ…-ç›®é–‰
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -147,7 +147,7 @@ surface120
 }
 surface121
 {
-	//•ÎŠç-–Ú•Â
+	//æ™®ç¬‘é¡”-ç›®é–‰
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -156,7 +156,7 @@ surface121
 }
 surface122
 {
-	//”ßÎŠç-–Ú•Â
+	//æ‚²ç¬‘é¡”-ç›®é–‰
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -165,7 +165,7 @@ surface122
 }
 surface123
 {
-	//ˆ«ÎŠç-–Ú•Â
+	//æ‚ªç¬‘é¡”-ç›®é–‰
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -174,7 +174,7 @@ surface123
 }
 surface124
 {
-	//Œy—-–Ú•Â
+	//è»½è½è¾¼-ç›®é–‰
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -183,7 +183,7 @@ surface124
 }
 surface125
 {
-	//d—-–Ú•Â
+	//é‡è½è¾¼-ç›®é–‰
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -192,7 +192,7 @@ surface125
 }
 surface126
 {
-	//‹Á‚«-–Ú•Â
+	//é©šã-ç›®é–‰
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -201,7 +201,7 @@ surface126
 }
 surface127
 {
-	//“{‚è-–Ú•Â
+	//æ€’ã‚Š-ç›®é–‰
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -210,7 +210,7 @@ surface127
 }
 surface130
 {
-	//–³•\î-Î•Â
+	//ç„¡è¡¨æƒ…-ç¬‘é–‰
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -219,7 +219,7 @@ surface130
 }
 surface131
 {
-	//•ÎŠç-Î•Â
+	//æ™®ç¬‘é¡”-ç¬‘é–‰
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -228,7 +228,7 @@ surface131
 }
 surface132
 {
-	//”ßÎŠç-Î•Â
+	//æ‚²ç¬‘é¡”-ç¬‘é–‰
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -237,7 +237,7 @@ surface132
 }
 surface133
 {
-	//ˆ«ÎŠç-Î•Â
+	//æ‚ªç¬‘é¡”-ç¬‘é–‰
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -246,7 +246,7 @@ surface133
 }
 surface134
 {
-	//Œy—-Î•Â
+	//è»½è½è¾¼-ç¬‘é–‰
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -255,7 +255,7 @@ surface134
 }
 surface135
 {
-	//d—-Î•Â
+	//é‡è½è¾¼-ç¬‘é–‰
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -264,7 +264,7 @@ surface135
 }
 surface136
 {
-	//‹Á‚«-Î•Â
+	//é©šã-ç¬‘é–‰
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -273,7 +273,7 @@ surface136
 }
 surface137
 {
-	//“{‚è-Î•Â
+	//æ€’ã‚Š-ç¬‘é–‰
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -282,7 +282,7 @@ surface137
 }
 surface140
 {
-	//–³•\î-ŠJŠá2
+	//ç„¡è¡¨æƒ…-é–‹çœ¼2
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -290,7 +290,7 @@ surface140
 }
 surface141
 {
-	//•ÎŠç-ŠJŠá2
+	//æ™®ç¬‘é¡”-é–‹çœ¼2
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -298,7 +298,7 @@ surface141
 }
 surface142
 {
-	//”ßÎŠç-ŠJŠá2
+	//æ‚²ç¬‘é¡”-é–‹çœ¼2
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -306,7 +306,7 @@ surface142
 }
 surface143
 {
-	//ˆ«ÎŠç-ŠJŠá2
+	//æ‚ªç¬‘é¡”-é–‹çœ¼2
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -314,7 +314,7 @@ surface143
 }
 surface144
 {
-	//Œy—-ŠJŠá2
+	//è»½è½è¾¼-é–‹çœ¼2
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -322,7 +322,7 @@ surface144
 }
 surface145
 {
-	//d—-ŠJŠá2
+	//é‡è½è¾¼-é–‹çœ¼2
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -330,7 +330,7 @@ surface145
 }
 surface146
 {
-	//‹Á‚«-ŠJŠá2
+	//é©šã-é–‹çœ¼2
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -338,7 +338,7 @@ surface146
 }
 surface147
 {
-	//“{‚è-ŠJŠá2
+	//æ€’ã‚Š-é–‹çœ¼2
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -346,7 +346,7 @@ surface147
 }
 surface150
 {
-	//–³•\î-”¼–Ú2
+	//ç„¡è¡¨æƒ…-åŠç›®2
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -354,7 +354,7 @@ surface150
 }
 surface151
 {
-	//•ÎŠç-”¼–Ú2
+	//æ™®ç¬‘é¡”-åŠç›®2
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -362,7 +362,7 @@ surface151
 }
 surface152
 {
-	//”ßÎŠç-”¼–Ú2
+	//æ‚²ç¬‘é¡”-åŠç›®2
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -370,7 +370,7 @@ surface152
 }
 surface153
 {
-	//ˆ«ÎŠç-”¼–Ú2
+	//æ‚ªç¬‘é¡”-åŠç›®2
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -378,7 +378,7 @@ surface153
 }
 surface154
 {
-	//Œy—-”¼–Ú2
+	//è»½è½è¾¼-åŠç›®2
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -386,7 +386,7 @@ surface154
 }
 surface155
 {
-	//d—-”¼–Ú2
+	//é‡è½è¾¼-åŠç›®2
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -394,7 +394,7 @@ surface155
 }
 surface156
 {
-	//‹Á‚«-”¼–Ú2
+	//é©šã-åŠç›®2
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -402,7 +402,7 @@ surface156
 }
 surface157
 {
-	//“{‚è-”¼–Ú2
+	//æ€’ã‚Š-åŠç›®2
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -410,7 +410,7 @@ surface157
 }
 surface200
 {
-	//–³•\î-ŠJŠá1-Ô–Ê
+	//ç„¡è¡¨æƒ…-é–‹çœ¼1-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -418,7 +418,7 @@ surface200
 }
 surface201
 {
-	//•ÎŠç-ŠJŠá1-Ô–Ê
+	//æ™®ç¬‘é¡”-é–‹çœ¼1-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -426,7 +426,7 @@ surface201
 }
 surface202
 {
-	//”ßÎŠç-ŠJŠá1-Ô–Ê
+	//æ‚²ç¬‘é¡”-é–‹çœ¼1-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -434,7 +434,7 @@ surface202
 }
 surface203
 {
-	//ˆ«ÎŠç-ŠJŠá1-Ô–Ê
+	//æ‚ªç¬‘é¡”-é–‹çœ¼1-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -442,7 +442,7 @@ surface203
 }
 surface204
 {
-	//Œy—-ŠJŠá1-Ô–Ê
+	//è»½è½è¾¼-é–‹çœ¼1-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -450,7 +450,7 @@ surface204
 }
 surface205
 {
-	//d—-ŠJŠá1-Ô–Ê
+	//é‡è½è¾¼-é–‹çœ¼1-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -458,7 +458,7 @@ surface205
 }
 surface206
 {
-	//‹Á‚«-ŠJŠá1-Ô–Ê
+	//é©šã-é–‹çœ¼1-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -466,7 +466,7 @@ surface206
 }
 surface207
 {
-	//“{‚è-ŠJŠá1-Ô–Ê
+	//æ€’ã‚Š-é–‹çœ¼1-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -474,7 +474,7 @@ surface207
 }
 surface210
 {
-	//–³•\î-”¼–Ú1-Ô–Ê
+	//ç„¡è¡¨æƒ…-åŠç›®1-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -482,7 +482,7 @@ surface210
 }
 surface211
 {
-	//•ÎŠç-”¼–Ú1-Ô–Ê
+	//æ™®ç¬‘é¡”-åŠç›®1-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -490,7 +490,7 @@ surface211
 }
 surface212
 {
-	//”ßÎŠç-”¼–Ú1-Ô–Ê
+	//æ‚²ç¬‘é¡”-åŠç›®1-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -498,7 +498,7 @@ surface212
 }
 surface213
 {
-	//ˆ«ÎŠç-”¼–Ú1-Ô–Ê
+	//æ‚ªç¬‘é¡”-åŠç›®1-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -506,7 +506,7 @@ surface213
 }
 surface214
 {
-	//Œy—-”¼–Ú1-Ô–Ê
+	//è»½è½è¾¼-åŠç›®1-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -514,7 +514,7 @@ surface214
 }
 surface215
 {
-	//d—-”¼–Ú1-Ô–Ê
+	//é‡è½è¾¼-åŠç›®1-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -522,7 +522,7 @@ surface215
 }
 surface216
 {
-	//‹Á‚«-”¼–Ú1-Ô–Ê
+	//é©šã-åŠç›®1-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -530,7 +530,7 @@ surface216
 }
 surface217
 {
-	//“{‚è-”¼–Ú1-Ô–Ê
+	//æ€’ã‚Š-åŠç›®1-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -538,7 +538,7 @@ surface217
 }
 surface220
 {
-	//–³•\î-–Ú•Â-Ô–Ê
+	//ç„¡è¡¨æƒ…-ç›®é–‰-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -547,7 +547,7 @@ surface220
 }
 surface221
 {
-	//•ÎŠç-–Ú•Â-Ô–Ê
+	//æ™®ç¬‘é¡”-ç›®é–‰-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -556,7 +556,7 @@ surface221
 }
 surface222
 {
-	//”ßÎŠç-–Ú•Â-Ô–Ê
+	//æ‚²ç¬‘é¡”-ç›®é–‰-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -565,7 +565,7 @@ surface222
 }
 surface223
 {
-	//ˆ«ÎŠç-–Ú•Â-Ô–Ê
+	//æ‚ªç¬‘é¡”-ç›®é–‰-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -574,7 +574,7 @@ surface223
 }
 surface224
 {
-	//Œy—-–Ú•Â-Ô–Ê
+	//è»½è½è¾¼-ç›®é–‰-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -583,7 +583,7 @@ surface224
 }
 surface225
 {
-	//d—-–Ú•Â-Ô–Ê
+	//é‡è½è¾¼-ç›®é–‰-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -592,7 +592,7 @@ surface225
 }
 surface226
 {
-	//‹Á‚«-–Ú•Â-Ô–Ê
+	//é©šã-ç›®é–‰-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -601,7 +601,7 @@ surface226
 }
 surface227
 {
-	//“{‚è-–Ú•Â-Ô–Ê
+	//æ€’ã‚Š-ç›®é–‰-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -610,7 +610,7 @@ surface227
 }
 surface230
 {
-	//–³•\î-Î•Â-Ô–Ê
+	//ç„¡è¡¨æƒ…-ç¬‘é–‰-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -619,7 +619,7 @@ surface230
 }
 surface231
 {
-	//•ÎŠç-Î•Â-Ô–Ê
+	//æ™®ç¬‘é¡”-ç¬‘é–‰-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -628,7 +628,7 @@ surface231
 }
 surface232
 {
-	//”ßÎŠç-Î•Â-Ô–Ê
+	//æ‚²ç¬‘é¡”-ç¬‘é–‰-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -637,7 +637,7 @@ surface232
 }
 surface233
 {
-	//ˆ«ÎŠç-Î•Â-Ô–Ê
+	//æ‚ªç¬‘é¡”-ç¬‘é–‰-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -646,7 +646,7 @@ surface233
 }
 surface234
 {
-	//Œy—-Î•Â-Ô–Ê
+	//è»½è½è¾¼-ç¬‘é–‰-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -655,7 +655,7 @@ surface234
 }
 surface235
 {
-	//d—-Î•Â-Ô–Ê
+	//é‡è½è¾¼-ç¬‘é–‰-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -664,7 +664,7 @@ surface235
 }
 surface236
 {
-	//‹Á‚«-Î•Â-Ô–Ê
+	//é©šã-ç¬‘é–‰-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -673,7 +673,7 @@ surface236
 }
 surface237
 {
-	//“{‚è-Î•Â-Ô–Ê
+	//æ€’ã‚Š-ç¬‘é–‰-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -682,7 +682,7 @@ surface237
 }
 surface240
 {
-	//–³•\î-ŠJŠá2-Ô–Ê
+	//ç„¡è¡¨æƒ…-é–‹çœ¼2-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -690,7 +690,7 @@ surface240
 }
 surface241
 {
-	//•ÎŠç-ŠJŠá2-Ô–Ê
+	//æ™®ç¬‘é¡”-é–‹çœ¼2-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -698,7 +698,7 @@ surface241
 }
 surface242
 {
-	//”ßÎŠç-ŠJŠá2-Ô–Ê
+	//æ‚²ç¬‘é¡”-é–‹çœ¼2-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -706,7 +706,7 @@ surface242
 }
 surface243
 {
-	//ˆ«ÎŠç-ŠJŠá2-Ô–Ê
+	//æ‚ªç¬‘é¡”-é–‹çœ¼2-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -714,7 +714,7 @@ surface243
 }
 surface244
 {
-	//Œy—-ŠJŠá2-Ô–Ê
+	//è»½è½è¾¼-é–‹çœ¼2-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -722,7 +722,7 @@ surface244
 }
 surface245
 {
-	//d—-ŠJŠá2-Ô–Ê
+	//é‡è½è¾¼-é–‹çœ¼2-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -730,7 +730,7 @@ surface245
 }
 surface246
 {
-	//‹Á‚«-ŠJŠá2-Ô–Ê
+	//é©šã-é–‹çœ¼2-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -738,7 +738,7 @@ surface246
 }
 surface247
 {
-	//“{‚è-ŠJŠá2-Ô–Ê
+	//æ€’ã‚Š-é–‹çœ¼2-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -746,7 +746,7 @@ surface247
 }
 surface250
 {
-	//–³•\î-”¼–Ú2-Ô–Ê
+	//ç„¡è¡¨æƒ…-åŠç›®2-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -754,7 +754,7 @@ surface250
 }
 surface251
 {
-	//•ÎŠç-”¼–Ú2-Ô–Ê
+	//æ™®ç¬‘é¡”-åŠç›®2-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -762,7 +762,7 @@ surface251
 }
 surface252
 {
-	//”ßÎŠç-”¼–Ú2-Ô–Ê
+	//æ‚²ç¬‘é¡”-åŠç›®2-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -770,7 +770,7 @@ surface252
 }
 surface253
 {
-	//ˆ«ÎŠç-”¼–Ú2-Ô–Ê
+	//æ‚ªç¬‘é¡”-åŠç›®2-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -778,7 +778,7 @@ surface253
 }
 surface254
 {
-	//Œy—-”¼–Ú2-Ô–Ê
+	//è»½è½è¾¼-åŠç›®2-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -786,7 +786,7 @@ surface254
 }
 surface255
 {
-	//d—-”¼–Ú2-Ô–Ê
+	//é‡è½è¾¼-åŠç›®2-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1202,0,0,0
@@ -794,7 +794,7 @@ surface255
 }
 surface256
 {
-	//‹Á‚«-”¼–Ú2-Ô–Ê
+	//é©šã-åŠç›®2-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1201,0,0,0
@@ -802,7 +802,7 @@ surface256
 }
 surface257
 {
-	//“{‚è-”¼–Ú2-Ô–Ê
+	//æ€’ã‚Š-åŠç›®2-èµ¤é¢
 	element0,base,rm_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,1203,0,0,0
@@ -810,7 +810,7 @@ surface257
 }
 surface300
 {
-	//‘f(¶)
+	//ç´ (å·¦)
 	element0,base,he_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,2201,0,0,0
@@ -818,7 +818,7 @@ surface300
 }
 surface301
 {
-	//Æ‚ê(¶)
+	//ç…§ã‚Œ(å·¦)
 	element0,base,he_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,2202,0,0,0
@@ -828,7 +828,7 @@ surface301
 }
 surface302
 {
-	//‹Á‚«(¶)
+	//é©šã(å·¦)
 	element0,base,he_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,2201,0,0,0
@@ -836,7 +836,7 @@ surface302
 }
 surface303
 {
-	//•sˆÀ(¶)
+	//ä¸å®‰(å·¦)
 	element0,base,he_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,2202,0,0,0
@@ -844,7 +844,7 @@ surface303
 }
 surface304
 {
-	//—(¶)
+	//è½è¾¼(å·¦)
 	element0,base,he_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,2202,0,0,0
@@ -852,7 +852,7 @@ surface304
 }
 surface305
 {
-	//”÷Î(¶)
+	//å¾®ç¬‘(å·¦)
 	element0,base,he_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,2201,0,0,0
@@ -860,7 +860,7 @@ surface305
 }
 surface306
 {
-	//–Ú•Â‚¶(¶)
+	//ç›®é–‰ã˜(å·¦)
 	element0,base,he_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,2201,0,0,0
@@ -868,7 +868,7 @@ surface306
 }
 surface307
 {
-	//“{‚è(¶)
+	//æ€’ã‚Š(å·¦)
 	element0,base,he_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,2203,0,0,0
@@ -876,7 +876,7 @@ surface307
 }
 surface308
 {
-	//©š}(¶)
+	//è‡ªå˜²(å·¦)
 	element0,base,he_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,2202,0,0,0
@@ -884,7 +884,7 @@ surface308
 }
 surface309
 {
-	//Æ‚ê“{‚è(¶)
+	//ç…§ã‚Œæ€’ã‚Š(å·¦)
 	element0,base,he_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,2203,0,0,0
@@ -894,7 +894,7 @@ surface309
 }
 surface310
 {
-	//‘f(‰E)
+	//ç´ (å³)
 	element0,base,he_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,2201,0,0,0
@@ -902,7 +902,7 @@ surface310
 }
 surface311
 {
-	//Æ‚ê(‰E)
+	//ç…§ã‚Œ(å³)
 	element0,base,he_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,2201,0,0,0
@@ -912,7 +912,7 @@ surface311
 }
 surface312
 {
-	//‹Á‚«(‰E)
+	//é©šã(å³)
 	element0,base,he_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,2201,0,0,0
@@ -920,7 +920,7 @@ surface312
 }
 surface313
 {
-	//•sˆÀ(‰E)
+	//ä¸å®‰(å³)
 	element0,base,he_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,2202,0,0,0
@@ -928,7 +928,7 @@ surface313
 }
 surface314
 {
-	//—(‰E)
+	//è½è¾¼(å³)
 	element0,base,he_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,2202,0,0,0
@@ -936,7 +936,7 @@ surface314
 }
 surface315
 {
-	//”÷Î(‰E)
+	//å¾®ç¬‘(å³)
 	element0,base,he_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,2201,0,0,0
@@ -944,7 +944,7 @@ surface315
 }
 surface316
 {
-	//–Ú•Â‚¶(‰E)
+	//ç›®é–‰ã˜(å³)
 	element0,base,he_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,2201,0,0,0
@@ -952,7 +952,7 @@ surface316
 }
 surface317
 {
-	//“{‚è(‰E)
+	//æ€’ã‚Š(å³)
 	element0,base,he_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,2203,0,0,0
@@ -960,7 +960,7 @@ surface317
 }
 surface318
 {
-	//©š}(‰E)
+	//è‡ªå˜²(å³)
 	element0,base,he_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,2202,0,0,0
@@ -968,7 +968,7 @@ surface318
 }
 surface319
 {
-	//Æ‚ê“{‚è(‰E)
+	//ç…§ã‚Œæ€’ã‚Š(å³)
 	element0,base,he_base.png,0,0
 	animation2.interval,runonce
 	animation2.pattern0,overlayfast,2203,0,0,0
@@ -978,116 +978,116 @@ surface319
 }
 surface.append200-299
 {
-	//rmÔ–Ê
+	//rmèµ¤é¢
 	animation10.interval,runonce
 	animation10.pattern0,overlayfast,1300,0,0,0
 }
 surface1000
 {
-	//rmŠJŠá1
+	//rmé–‹çœ¼1
 	element0,base,rm_eye01.png,0,0
 }
 surface1001
 {
-	//rmŠJŠá2
+	//rmé–‹çœ¼2
 	element0,base,rm_eye05.png,0,0
 }
 surface1010
 {
-	//rm”¼–Ú1
+	//rmåŠç›®1
 	element0,base,rm_eye02.png,0,0
 }
 surface1011
 {
-	//rm”¼–Ú2
+	//rmåŠç›®2
 	element0,base,rm_eye06.png,0,0
 }
 surface1020
 {
-	//rm•Â–Ú
+	//rmé–‰ç›®
 	element0,base,rm_eye03.png,0,0
 }
 surface1100
 {
-	//rmŠá‚Ìã‚Ì”¯
+	//rmçœ¼ã®ä¸Šã®é«ª
 	element0,base,rm_kao-no-ue.png,0,0
 }
 surface1201
 {
-	//rm”û1
+	//rmçœ‰1
 	element0,base,rm_mayu01.png,0,0
 }
 surface1202
 {
-	//rm”û2
+	//rmçœ‰2
 	element0,base,rm_mayu02.png,0,0
 }
 surface1203
 {
-	//rm”û3
+	//rmçœ‰3
 	element0,base,rm_mayu03.png,0,0
 }
 surface1300
 {
-	//rmÔ–Ê
+	//rmèµ¤é¢
 	element0,base,rm_tere.png,0,0
 }
 surface2000
 {
-	//he–Ú•Â‚¶
+	//heç›®é–‰ã˜
 	element0,base,he_eye03.png,0,0
 }
 surface2001
 {
-	//”¼–Ú1
+	//åŠç›®1
 	element0,base,he_eye02.png,0,0
 }
 surface2002
 {
-	//”¼–Ú2
+	//åŠç›®2
 	element0,base,he_eye06.png,0,0
 }
 surface2003
 {
-	//ŠJŠá1
+	//é–‹çœ¼1
 	element0,base,he_eye01.png,0,0
 }
 surface2004
 {
-	//ŠJŠá2
+	//é–‹çœ¼2
 	element0,base,he_eye05.png,0,0
 }
 surface2010
 {
-	//Šá‚Ìã‚Ì”¯
+	//çœ¼ã®ä¸Šã®é«ª
 	element0,base,he_kao-no-ue.png,0,0
 }
 surface2201
 {
-	//he”û1
+	//heçœ‰1
 	element0,base,he_mayu01.png,0,0
 }
 surface2202
 {
-	//he”û2
+	//heçœ‰2
 	element0,base,he_mayu02.png,0,0
 }
 surface2203
 {
-	//he”û3
+	//heçœ‰3
 	element0,base,he_mayu03.png,0,0
 }
 surface2300
 {
-	//heÔ–Ê
+	//heèµ¤é¢
 	element0,base,he_tere.png,0,0
 }
 surface.append100-299
 {
-	//rmŠá‚Ìã‚Ì”¯‚ğí•`Ê
+	//rmçœ¼ã®ä¸Šã®é«ªã‚’å¸¸æ™‚æå†™
 	animation11.interval,runonce
 	animation11.pattern0,overlayfast,1100,0,0,0
-	//rm“–‚½‚è”»’è
+	//rmå½“ãŸã‚Šåˆ¤å®š
 //	collisionex0,Head0,rect,105,6,295,65
 //	collisionex1,Eye0,polygon,179,93,231,89,234,149
 //	collisionex2,Hand0,polygon,159,295,190,282,222,284,234,311,230,322,210,342,165,337
@@ -1096,10 +1096,10 @@ surface.append100-299
 }
 surface.append100-109,200-209
 {
-	//rmŠJŠá1‚ğí•`Ê
+	//rmé–‹çœ¼1ã‚’å¸¸æ™‚æå†™
 	animation0.interval,runonce
 	animation0.pattern0,overlayfast,1000,0,0,0
-	//rmŠJŠá1‚Ü‚Î‚½‚«
+	//rmé–‹çœ¼1ã¾ã°ãŸã
 	animation1.interval,rarely
 	animation1.pattern0,stop,0
 	animation1.pattern1,overlayfast,1020,0,0,0
@@ -1110,10 +1110,10 @@ surface.append100-109,200-209
 }
 surface.append140-149,240-249
 {
-	//rmŠJŠá2‚ğí•`Ê
+	//rmé–‹çœ¼2ã‚’å¸¸æ™‚æå†™
 	animation0.interval,runonce
 	animation0.pattern0,overlayfast,1001,0,0,0
-	//rmŠJŠá2‚Ü‚Î‚½‚«
+	//rmé–‹çœ¼2ã¾ã°ãŸã
 	animation1.interval,rarely
 	animation1.pattern0,stop,0
 	animation1.pattern1,overlayfast,1020,0,0,0
@@ -1124,10 +1124,10 @@ surface.append140-149,240-249
 }
 surface.append110-119,210-219
 {
-	//rm”¼–Ú1‚ğí•`Ê
+	//rmåŠç›®1ã‚’å¸¸æ™‚æå†™
 	animation0.interval,runonce
 	animation0.pattern0,overlayfast,1010,0,0,0
-//	//rm”¼–Ú1‚Ü‚Î‚½‚«
+//	//rmåŠç›®1ã¾ã°ãŸã
 //	animation1.interval,random,11
 //	animation1.pattern0,stop,0
 //	animation1.pattern1,overlayfast,1020,0,0,0
@@ -1137,10 +1137,10 @@ surface.append110-119,210-219
 }
 surface.append150-159,250-259
 {
-	//rm”¼–Ú1‚ğí•`Ê
+	//rmåŠç›®1ã‚’å¸¸æ™‚æå†™
 	animation0.interval,runonce
 	animation0.pattern0,overlayfast,1011,0,0,0
-//	//rm”¼–Ú1‚Ü‚Î‚½‚«
+//	//rmåŠç›®1ã¾ã°ãŸã
 //	animation1.interval,random,11
 //	animation1.pattern0,stop,0
 //	animation1.pattern1,overlayfast,1020,0,0,0
@@ -1150,15 +1150,15 @@ surface.append150-159,250-259
 }
 surface.append306,316
 {
-	//–Ú•Â‚¶‚ğí•`Ê
+	//ç›®é–‰ã˜ã‚’å¸¸æ™‚æå†™
 	element5,overlayfast,he_eye03.png,0,0
 }
 surface.append300-305,307-309
 {
-	//ŠJŠá1‚ğí•`Ê
+	//é–‹çœ¼1ã‚’å¸¸æ™‚æå†™
 	animation0.interval,runonce
 	animation0.pattern0,overlayfast,2003,0,0,0
-	//‚Ü‚Î‚½‚«
+	//ã¾ã°ãŸã
 	animation1.interval,rarely
 	animation1.pattern0,stop,0
 	animation1.pattern1,overlayfast,2000,0,0,0
@@ -1169,10 +1169,10 @@ surface.append300-305,307-309
 }
 surface.append310-315,317-319
 {
-	//ŠJŠá2‚ğí•`Ê
+	//é–‹çœ¼2ã‚’å¸¸æ™‚æå†™
 	animation0.interval,runonce
 	animation0.pattern0,overlayfast,2004,0,0,0
-	//‚Ü‚Î‚½‚«
+	//ã¾ã°ãŸã
 	animation1.interval,rarely
 	animation1.pattern0,stop,0
 	animation1.pattern1,overlayfast,2000,0,0,0
@@ -1183,10 +1183,10 @@ surface.append310-315,317-319
 }
 surface.append300-319
 {
-	//”¯‚Ì–Ñ”í‚¹‚é‚â‚Â
+	//é«ªã®æ¯›è¢«ã›ã‚‹ã‚„ã¤
 	animation11.interval,runonce
 	animation11.pattern0,overlayfast,2010,0,0,0
-	//“–‚½‚è”»’è
+	//å½“ãŸã‚Šåˆ¤å®š
 //	collisionex0,Bust,rect,97,281,227,344
 //	collisionex1,Head,polygon,82,70,103,34,148,10,197,16,239,51,246,77
 //	collisionex2,Eye,polygon,109,113,134,108,144,128,115,127

@@ -1,4 +1,4 @@
-charset, Shift_JIS
+charset, UTF-8
 type,ghost
-name,‚»‚Ì‹F‚è‚Í¯‚Æ‚È‚é
+name,ãã®ç¥ˆã‚Šã¯æ˜Ÿã¨ãªã‚‹
 directory,a-wish-may-be-a-star

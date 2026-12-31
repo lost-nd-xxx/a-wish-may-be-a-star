@@ -247,4 +247,4 @@
 ：\![open,browser,（更新履歴）]
 
 ＠更新履歴
-http://lost-nd-xxx.hateblo.jp/category/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E6%9B%B4%E6%96%B0%EF%BC%9A%E3%81%9D%E3%81%AE%E6%98%9F
+https://github.com/lost-nd-xxx/a-wish-may-be-a-star/releases

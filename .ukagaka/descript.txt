@@ -1,0 +1,12 @@
+//meta info
+type,ghost
+name,その祈りは星となる
+uuid,z0IdCJMxQggP/1NC6p6EhQ==
+sakura.name,レーシュ
+kero.name,ハウンド・エコー
+has_terms,0
+craftman,ろすえん
+craftmanurl,https://lnx.flop.jp/
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/a-wish-may-be-a-star/main/
+languages,Japanese
+tags,original

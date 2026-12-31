@@ -1,0 +1,16 @@
+charset,Shift_JIS
+craftman,mkbt
+name,master
+type,shell
+craftmanw,mkbt
+craftmanurl,http://wei.xxxxxxxx.jp/
+seriko.use_self_alpha,1
+menu.background.bitmap.filename,menu_background.png
+menu.foreground.bitmap.filename,menu_foreground.png
+menu.sidebar.bitmap.filename,menu_sidebar.png
+menu.background.font.color.r,0
+menu.background.font.color.g,0
+menu.background.font.color.b,0
+menu.foreground.font.color.r,255
+menu.foreground.font.color.g,255
+menu.foreground.font.color.b,255

@@ -1,0 +1,1195 @@
+charset, Shift_JIS
+descript
+{
+	version,1
+}
+surface3000
+{
+	//虚無
+	element0,base,surface3000.png,0,0
+}
+surface100
+{
+	//無表情-開眼1
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti01.png,0,0
+}
+surface101
+{
+	//普笑顔-開眼1
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+}
+surface102
+{
+	//悲笑顔-開眼1
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+}
+surface103
+{
+	//悪笑顔-開眼1
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti05.png,0,0
+}
+surface104
+{
+	//軽落込-開眼1
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+}
+surface105
+{
+	//重落込-開眼1
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+}
+surface106
+{
+	//驚き-開眼1
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+}
+surface107
+{
+	//怒り-開眼1
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+}
+surface110
+{
+	//無表情-半目1
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti01.png,0,0
+}
+surface111
+{
+	//普笑顔-半目1
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+}
+surface112
+{
+	//悲笑顔-半目1
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+}
+surface113
+{
+	//悪笑顔-半目1
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti05.png,0,0
+}
+surface114
+{
+	//軽落込-半目1
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+}
+surface115
+{
+	//重落込-半目1
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+}
+surface116
+{
+	//驚き-半目1
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+}
+surface117
+{
+	//怒り-半目1
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+}
+surface120
+{
+	//無表情-目閉
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti01.png,0,0
+	element4,overlayfast,rm_eye03.png,0,0
+}
+surface121
+{
+	//普笑顔-目閉
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+	element4,overlayfast,rm_eye03.png,0,0
+}
+surface122
+{
+	//悲笑顔-目閉
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+	element4,overlayfast,rm_eye03.png,0,0
+}
+surface123
+{
+	//悪笑顔-目閉
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti05.png,0,0
+	element4,overlayfast,rm_eye03.png,0,0
+}
+surface124
+{
+	//軽落込-目閉
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+	element4,overlayfast,rm_eye03.png,0,0
+}
+surface125
+{
+	//重落込-目閉
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+	element4,overlayfast,rm_eye03.png,0,0
+}
+surface126
+{
+	//驚き-目閉
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+	element4,overlayfast,rm_eye03.png,0,0
+}
+surface127
+{
+	//怒り-目閉
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+	element4,overlayfast,rm_eye03.png,0,0
+}
+surface130
+{
+	//無表情-笑閉
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti01.png,0,0
+	element4,overlayfast,rm_eye04.png,0,0
+}
+surface131
+{
+	//普笑顔-笑閉
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+	element4,overlayfast,rm_eye04.png,0,0
+}
+surface132
+{
+	//悲笑顔-笑閉
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+	element4,overlayfast,rm_eye04.png,0,0
+}
+surface133
+{
+	//悪笑顔-笑閉
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti05.png,0,0
+	element4,overlayfast,rm_eye04.png,0,0
+}
+surface134
+{
+	//軽落込-笑閉
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+	element4,overlayfast,rm_eye04.png,0,0
+}
+surface135
+{
+	//重落込-笑閉
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+	element4,overlayfast,rm_eye04.png,0,0
+}
+surface136
+{
+	//驚き-笑閉
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+	element4,overlayfast,rm_eye04.png,0,0
+}
+surface137
+{
+	//怒り-笑閉
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+	element4,overlayfast,rm_eye04.png,0,0
+}
+surface140
+{
+	//無表情-開眼2
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti01.png,0,0
+}
+surface141
+{
+	//普笑顔-開眼2
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+}
+surface142
+{
+	//悲笑顔-開眼2
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+}
+surface143
+{
+	//悪笑顔-開眼2
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti05.png,0,0
+}
+surface144
+{
+	//軽落込-開眼2
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+}
+surface145
+{
+	//重落込-開眼2
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+}
+surface146
+{
+	//驚き-開眼2
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+}
+surface147
+{
+	//怒り-開眼2
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+}
+surface150
+{
+	//無表情-半目2
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti01.png,0,0
+}
+surface151
+{
+	//普笑顔-半目2
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+}
+surface152
+{
+	//悲笑顔-半目2
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+}
+surface153
+{
+	//悪笑顔-半目2
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti05.png,0,0
+}
+surface154
+{
+	//軽落込-半目2
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+}
+surface155
+{
+	//重落込-半目2
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+}
+surface156
+{
+	//驚き-半目2
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+}
+surface157
+{
+	//怒り-半目2
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+}
+surface200
+{
+	//無表情-開眼1-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti01.png,0,0
+}
+surface201
+{
+	//普笑顔-開眼1-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+}
+surface202
+{
+	//悲笑顔-開眼1-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+}
+surface203
+{
+	//悪笑顔-開眼1-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti05.png,0,0
+}
+surface204
+{
+	//軽落込-開眼1-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+}
+surface205
+{
+	//重落込-開眼1-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+}
+surface206
+{
+	//驚き-開眼1-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+}
+surface207
+{
+	//怒り-開眼1-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+}
+surface210
+{
+	//無表情-半目1-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti01.png,0,0
+}
+surface211
+{
+	//普笑顔-半目1-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+}
+surface212
+{
+	//悲笑顔-半目1-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+}
+surface213
+{
+	//悪笑顔-半目1-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti05.png,0,0
+}
+surface214
+{
+	//軽落込-半目1-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+}
+surface215
+{
+	//重落込-半目1-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+}
+surface216
+{
+	//驚き-半目1-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+}
+surface217
+{
+	//怒り-半目1-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+}
+surface220
+{
+	//無表情-目閉-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti01.png,0,0
+	element4,overlayfast,rm_eye03.png,0,0
+}
+surface221
+{
+	//普笑顔-目閉-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+	element4,overlayfast,rm_eye03.png,0,0
+}
+surface222
+{
+	//悲笑顔-目閉-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+	element4,overlayfast,rm_eye03.png,0,0
+}
+surface223
+{
+	//悪笑顔-目閉-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti05.png,0,0
+	element4,overlayfast,rm_eye03.png,0,0
+}
+surface224
+{
+	//軽落込-目閉-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+	element4,overlayfast,rm_eye03.png,0,0
+}
+surface225
+{
+	//重落込-目閉-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+	element4,overlayfast,rm_eye03.png,0,0
+}
+surface226
+{
+	//驚き-目閉-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+	element4,overlayfast,rm_eye03.png,0,0
+}
+surface227
+{
+	//怒り-目閉-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+	element4,overlayfast,rm_eye03.png,0,0
+}
+surface230
+{
+	//無表情-笑閉-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti01.png,0,0
+	element4,overlayfast,rm_eye04.png,0,0
+}
+surface231
+{
+	//普笑顔-笑閉-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+	element4,overlayfast,rm_eye04.png,0,0
+}
+surface232
+{
+	//悲笑顔-笑閉-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+	element4,overlayfast,rm_eye04.png,0,0
+}
+surface233
+{
+	//悪笑顔-笑閉-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti05.png,0,0
+	element4,overlayfast,rm_eye04.png,0,0
+}
+surface234
+{
+	//軽落込-笑閉-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+	element4,overlayfast,rm_eye04.png,0,0
+}
+surface235
+{
+	//重落込-笑閉-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+	element4,overlayfast,rm_eye04.png,0,0
+}
+surface236
+{
+	//驚き-笑閉-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+	element4,overlayfast,rm_eye04.png,0,0
+}
+surface237
+{
+	//怒り-笑閉-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+	element4,overlayfast,rm_eye04.png,0,0
+}
+surface240
+{
+	//無表情-開眼2-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti01.png,0,0
+}
+surface241
+{
+	//普笑顔-開眼2-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+}
+surface242
+{
+	//悲笑顔-開眼2-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+}
+surface243
+{
+	//悪笑顔-開眼2-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti05.png,0,0
+}
+surface244
+{
+	//軽落込-開眼2-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+}
+surface245
+{
+	//重落込-開眼2-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+}
+surface246
+{
+	//驚き-開眼2-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+}
+surface247
+{
+	//怒り-開眼2-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+}
+surface250
+{
+	//無表情-半目2-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti01.png,0,0
+}
+surface251
+{
+	//普笑顔-半目2-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+}
+surface252
+{
+	//悲笑顔-半目2-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti04.png,0,0
+}
+surface253
+{
+	//悪笑顔-半目2-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti05.png,0,0
+}
+surface254
+{
+	//軽落込-半目2-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+}
+surface255
+{
+	//重落込-半目2-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1202,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+}
+surface256
+{
+	//驚き-半目2-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1201,0,0,0
+	element2,overlayfast,rm_kuti02.png,0,0
+}
+surface257
+{
+	//怒り-半目2-赤面
+	element0,base,rm_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,1203,0,0,0
+	element2,overlayfast,rm_kuti03.png,0,0
+}
+surface300
+{
+	//素(左)
+	element0,base,he_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,2201,0,0,0
+	element2,overlayfast,he_kuti01.png,0,0
+}
+surface301
+{
+	//照れ(左)
+	element0,base,he_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,2202,0,0,0
+	element2,overlayfast,he_kuti01.png,0,0
+	animation10.interval,runonce
+	animation10.pattern0,overlayfast,2300,0,0,0
+}
+surface302
+{
+	//驚き(左)
+	element0,base,he_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,2201,0,0,0
+	element2,overlayfast,he_kuti02.png,0,0
+}
+surface303
+{
+	//不安(左)
+	element0,base,he_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,2202,0,0,0
+	element2,overlayfast,he_kuti01.png,0,0
+}
+surface304
+{
+	//落込(左)
+	element0,base,he_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,2202,0,0,0
+	element2,overlayfast,he_kuti02.png,0,0
+}
+surface305
+{
+	//微笑(左)
+	element0,base,he_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,2201,0,0,0
+	element2,overlayfast,he_kuti03.png,0,0
+}
+surface306
+{
+	//目閉じ(左)
+	element0,base,he_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,2201,0,0,0
+	element2,overlayfast,he_kuti01.png,0,0
+}
+surface307
+{
+	//怒り(左)
+	element0,base,he_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,2203,0,0,0
+	element2,overlayfast,he_kuti02.png,0,0
+}
+surface308
+{
+	//自嘲(左)
+	element0,base,he_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,2202,0,0,0
+	element2,overlayfast,he_kuti04.png,0,0
+}
+surface309
+{
+	//照れ怒り(左)
+	element0,base,he_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,2203,0,0,0
+	element2,overlayfast,he_kuti02.png,0,0
+	animation10.interval,runonce
+	animation10.pattern0,overlayfast,2300,0,0,0
+}
+surface310
+{
+	//素(右)
+	element0,base,he_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,2201,0,0,0
+	element2,overlayfast,he_kuti01.png,0,0
+}
+surface311
+{
+	//照れ(右)
+	element0,base,he_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,2201,0,0,0
+	element2,overlayfast,he_kuti01.png,0,0
+	animation10.interval,runonce
+	animation10.pattern0,overlayfast,2300,0,0,0
+}
+surface312
+{
+	//驚き(右)
+	element0,base,he_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,2201,0,0,0
+	element2,overlayfast,he_kuti02.png,0,0
+}
+surface313
+{
+	//不安(右)
+	element0,base,he_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,2202,0,0,0
+	element2,overlayfast,he_kuti01.png,0,0
+}
+surface314
+{
+	//落込(右)
+	element0,base,he_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,2202,0,0,0
+	element2,overlayfast,he_kuti02.png,0,0
+}
+surface315
+{
+	//微笑(右)
+	element0,base,he_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,2201,0,0,0
+	element2,overlayfast,he_kuti03.png,0,0
+}
+surface316
+{
+	//目閉じ(右)
+	element0,base,he_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,2201,0,0,0
+	element2,overlayfast,he_kuti01.png,0,0
+}
+surface317
+{
+	//怒り(右)
+	element0,base,he_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,2203,0,0,0
+	element2,overlayfast,he_kuti02.png,0,0
+}
+surface318
+{
+	//自嘲(右)
+	element0,base,he_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,2202,0,0,0
+	element2,overlayfast,he_kuti04.png,0,0
+}
+surface319
+{
+	//照れ怒り(右)
+	element0,base,he_base.png,0,0
+	animation2.interval,runonce
+	animation2.pattern0,overlayfast,2203,0,0,0
+	element2,overlayfast,he_kuti02.png,0,0
+	animation10.interval,runonce
+	animation10.pattern0,overlayfast,2300,0,0,0
+}
+surface.append200-299
+{
+	//rm赤面
+	animation10.interval,runonce
+	animation10.pattern0,overlayfast,1300,0,0,0
+}
+surface1000
+{
+	//rm開眼1
+	element0,base,rm_eye01.png,0,0
+}
+surface1001
+{
+	//rm開眼2
+	element0,base,rm_eye05.png,0,0
+}
+surface1010
+{
+	//rm半目1
+	element0,base,rm_eye02.png,0,0
+}
+surface1011
+{
+	//rm半目2
+	element0,base,rm_eye06.png,0,0
+}
+surface1020
+{
+	//rm閉目
+	element0,base,rm_eye03.png,0,0
+}
+surface1100
+{
+	//rm眼の上の髪
+	element0,base,rm_kao-no-ue.png,0,0
+}
+surface1201
+{
+	//rm眉1
+	element0,base,rm_mayu01.png,0,0
+}
+surface1202
+{
+	//rm眉2
+	element0,base,rm_mayu02.png,0,0
+}
+surface1203
+{
+	//rm眉3
+	element0,base,rm_mayu03.png,0,0
+}
+surface1300
+{
+	//rm赤面
+	element0,base,rm_tere.png,0,0
+}
+surface2000
+{
+	//he目閉じ
+	element0,base,he_eye03.png,0,0
+}
+surface2001
+{
+	//半目1
+	element0,base,he_eye02.png,0,0
+}
+surface2002
+{
+	//半目2
+	element0,base,he_eye06.png,0,0
+}
+surface2003
+{
+	//開眼1
+	element0,base,he_eye01.png,0,0
+}
+surface2004
+{
+	//開眼2
+	element0,base,he_eye05.png,0,0
+}
+surface2010
+{
+	//眼の上の髪
+	element0,base,he_kao-no-ue.png,0,0
+}
+surface2201
+{
+	//he眉1
+	element0,base,he_mayu01.png,0,0
+}
+surface2202
+{
+	//he眉2
+	element0,base,he_mayu02.png,0,0
+}
+surface2203
+{
+	//he眉3
+	element0,base,he_mayu03.png,0,0
+}
+surface2300
+{
+	//he赤面
+	element0,base,he_tere.png,0,0
+}
+surface.append100-299
+{
+	//rm眼の上の髪を常時描写
+	animation11.interval,runonce
+	animation11.pattern0,overlayfast,1100,0,0,0
+	//rm当たり判定
+//	collisionex0,Head0,rect,105,6,295,65
+//	collisionex1,Eye0,polygon,179,93,231,89,234,149
+//	collisionex2,Hand0,polygon,159,295,190,282,222,284,234,311,230,322,210,342,165,337
+//	collisionex3,Bust0,polygon,140,273,270,274,274,339,240,339,235,287,147,283
+//	collisionex4,Ring0,circle,194,260,12
+}
+surface.append100-109,200-209
+{
+	//rm開眼1を常時描写
+	animation0.interval,runonce
+	animation0.pattern0,overlayfast,1000,0,0,0
+	//rm開眼1まばたき
+	animation1.interval,rarely
+	animation1.pattern0,stop,0
+	animation1.pattern1,overlayfast,1020,0,0,0
+	animation1.pattern2,overlayfast,1010,50-100,0,0
+	animation1.pattern3,overlayfast,1000,50-100,0,0
+	animation1.pattern4,start,0
+	animation1.pattern5,overlayfast,-1,0,0,0
+}
+surface.append140-149,240-249
+{
+	//rm開眼2を常時描写
+	animation0.interval,runonce
+	animation0.pattern0,overlayfast,1001,0,0,0
+	//rm開眼2まばたき
+	animation1.interval,rarely
+	animation1.pattern0,stop,0
+	animation1.pattern1,overlayfast,1020,0,0,0
+	animation1.pattern2,overlayfast,1011,50-100,0,0
+	animation1.pattern3,overlayfast,1001,50-100,0,0
+	animation1.pattern4,start,0
+	animation1.pattern5,overlayfast,-1,0,0,0
+}
+surface.append110-119,210-219
+{
+	//rm半目1を常時描写
+	animation0.interval,runonce
+	animation0.pattern0,overlayfast,1010,0,0,0
+//	//rm半目1まばたき
+//	animation1.interval,random,11
+//	animation1.pattern0,stop,0
+//	animation1.pattern1,overlayfast,1020,0,0,0
+//	animation1.pattern2,overlayfast,1010,500-999,0,0
+//	animation1.pattern4,overlayfast,-1,500-999,0,0
+//	animation1.pattern4,start,0
+}
+surface.append150-159,250-259
+{
+	//rm半目1を常時描写
+	animation0.interval,runonce
+	animation0.pattern0,overlayfast,1011,0,0,0
+//	//rm半目1まばたき
+//	animation1.interval,random,11
+//	animation1.pattern0,stop,0
+//	animation1.pattern1,overlayfast,1020,0,0,0
+//	animation1.pattern2,overlayfast,1011,500-999,0,0
+//	animation1.pattern4,overlayfast,-1,500-999,0,0
+//	animation1.pattern4,start,0
+}
+surface.append306,316
+{
+	//目閉じを常時描写
+	element5,overlayfast,he_eye03.png,0,0
+}
+surface.append300-305,307-309
+{
+	//開眼1を常時描写
+	animation0.interval,runonce
+	animation0.pattern0,overlayfast,2003,0,0,0
+	//まばたき
+	animation1.interval,rarely
+	animation1.pattern0,stop,0
+	animation1.pattern1,overlayfast,2000,0,0,0
+	animation1.pattern2,overlayfast,2001,50-100,0,0
+	animation1.pattern3,overlayfast,2003,50-100,0,0
+	animation1.pattern4,start,0
+	animation1.pattern5,overlayfast,-1,0,0,0
+}
+surface.append310-315,317-319
+{
+	//開眼2を常時描写
+	animation0.interval,runonce
+	animation0.pattern0,overlayfast,2004,0,0,0
+	//まばたき
+	animation1.interval,rarely
+	animation1.pattern0,stop,0
+	animation1.pattern1,overlayfast,2000,0,0,0
+	animation1.pattern2,overlayfast,2002,50-100,0,0
+	animation1.pattern3,overlayfast,2004,50-100,0,0
+	animation1.pattern4,start,0
+	animation1.pattern5,overlayfast,-1,0,0,0
+}
+surface.append300-319
+{
+	//髪の毛被せるやつ
+	animation11.interval,runonce
+	animation11.pattern0,overlayfast,2010,0,0,0
+	//当たり判定
+//	collisionex0,Bust,rect,97,281,227,344
+//	collisionex1,Head,polygon,82,70,103,34,148,10,197,16,239,51,246,77
+//	collisionex2,Eye,polygon,109,113,134,108,144,128,115,127
+//	collisionex3,Burn,polygon,163,111,183,79,207,127,204,148,172,139
+//	collisionex4,Cross,rect,135,241,181,281
+}

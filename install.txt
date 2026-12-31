@@ -1,0 +1,4 @@
+charset, Shift_JIS
+type,ghost
+name,‚»‚Ì‹F‚è‚Í¯‚Æ‚È‚é
+directory,a-wish-may-be-a-star

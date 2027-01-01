@@ -22,7 +22,6 @@ shell/master/e31.png
 shell/master/e32.png
 shell/master/e33.png
 shell/master/e41.png
-shell/master/surface00.png
 shell/master/he_parts.txt
 shell/master/readme.txt
 shell/master/surface01.txt
